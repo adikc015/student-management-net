@@ -1,0 +1,46 @@
+## Editor directories and files
+.vscode/
+.vs/
+.idea/
+
+## Build / output
+bin/
+obj/
+*/bin/
+*/obj/
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+
+## SQLite / database files
+student.db
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+
+## Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+## OS generated files
+Thumbs.db
+.DS_Store
+
+## User and IDE files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Misc
+*.pdb
+artifacts/
+
+# Ignore JetBrains Rider caches
+/.idea/
